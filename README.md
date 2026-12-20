@@ -766,3 +766,20 @@ boop-agent can be deployed across multiple availability zones for fault toleranc
 
 ### Cost
 Estimated 2.5x single-zone cost. Worth it for >99.95% uptime target.
+
+
+## Responsible Disclosure
+
+Found a security issue? **Please do not file a public issue.**
+
+Contact us privately:
+- Email: security@example.com
+- PGP key fingerprint: `A1B2 C3D4 E5F6 7890`
+
+### What we will do
+1. Acknowledge receipt within 48 hours
+2. Investigate and confirm
+3. Prepare a fix + coordinated disclosure date
+4. Publish CVE advisory on the agreed date
+
+**Do not disclose publicly before we have a fix.**
