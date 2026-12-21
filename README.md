@@ -783,3 +783,22 @@ Contact us privately:
 4. Publish CVE advisory on the agreed date
 
 **Do not disclose publicly before we have a fix.**
+
+
+## Configuration
+
+boop-agent uses environment variables or a `.env` file for configuration.
+
+### Required
+| Variable | Description | Default |
+|----------|-------------|---------|
+| `DATABASE_URL` | JDBC connection string | `jdbc:sqlite:boop-agent.db` |
+| `LOG_LEVEL` | Logging level | `INFO` |
+
+### Optional
+| Variable | Description |
+|----------|-------------|
+| `CACHE_TTL` | Cache lifetime in seconds |
+| `FEATURE_NEW_UI` | Enable experimental UI |
+
+Copy `.env.example` to `.env` and edit accordingly.
